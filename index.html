@@ -35,158 +35,7 @@
     })(window,document,'script','dataLayer','GTM-5CSKLS7N');</script>
     <!-- End Google Tag Manager -->
 
-<!-- Dynamic SEO + multi-product JSON-LD with long-tail keywords -->
-<script>
-    (function () {
-      var LONG_TAIL_KEYWORD = "AI-driven inbox management for small businesses Australia";
-      var SITE = {
-        name: "Key AI Solution",
-        url: "https://www.keyaisolution.com/",
-        logo: "https://www.keyaisolution.com/images/logo.webp",
-        email: "info@keyaisolution.com",
-        phone: "04410844761",
-        priceCurrency: "AUD",
-        sameAs: [
-          "https://www.linkedin.com/in/ireneusz-irek-niedbala-532898ba/",
-          "https://www.facebook.com/profile.php?id=61578081453892",
-          "https://www.youtube.com/@chainAIvision",
-          "https://www.instagram.com/chainaivision/",
-          "https://www.tiktok.com/@chainaivision"
-        ]
-      };
-    
-      // ---- Products ----
-      var PRODUCTS = [
-        { id: "KAIS-INBOX-001", name: "AI-Driven Inbox Management", description: "AI-driven inbox management for small businesses Australia. Automatically categorizes and prioritizes incoming leads and billing emails. Also ideal for startups in Sydney and customer support teams in Brisbane.", category: "AI Automation" },
-        { id: "KAIS-FOLLOW-002", name: "Personalised Email Follow-Ups", description: "Automated personalised email follow-up software for invoices and leads. AI follow-up emails for small business leads Melbourne. Smart reminders for client communication in Australia.", category: "AI Automation" },
-        { id: "KAIS-QUAL-003", name: "AI-Driven Lead Qualification", description: "AI lead qualification tool for B2B businesses Sydney. AI sales lead scoring software Australia. Automatically captures lead information and verifies contacts.", category: "Lead Management" },
-        { id: "KAIS-INVOICE-004", name: "Automated Invoice Processing", description: "AI invoice processing software for accountants in Australia. Automated invoice data extraction for Xero and MYOB. AI invoice approval workflow for small business Sydney.", category: "Accounting Automation" },
-        { id: "KAIS-ONBOARD-005", name: "Client Documents Onboarding", description: "AI client document onboarding automation for law firms. Automated client onboarding software for accountants Australia. AI tool for digitising client forms and contracts Sydney.", category: "Document Automation" },
-        { id: "KAIS-DOCS-006", name: "AI-Driven Document Management", description: "AI-powered document management system with smart search. Vector database document storage for enterprises Australia. AI search tool for internal company documents Sydney.", category: "Knowledge Management" },
-        { id: "KAIS-RAG-007", name: "Conversational Knowledge Base Access", description: "AI conversational knowledge base for businesses Brisbane. Chatbot with RAG knowledge base integration Australia. AI knowledge base assistant for employees Sydney.", category: "Conversational AI" },
-        { id: "KAIS-LEADS-008", name: "Automated Lead Generation", description: "AI automated lead generation for small businesses Melbourne. AI marketing tool to find new clients Australia. AI software for generating B2B leads Sydney.", category: "Lead Generation" },
-        { id: "KAIS-CONTENT-009", name: "Automated Content Generation", description: "AI content generation tool for marketing agencies Australia. AI copywriting software for small businesses Sydney. AI automated blog writing tool Melbourne.", category: "Content Automation" },
-        { id: "KAIS-ASSIST-010", name: "Ultimate Assistant", description: "AI business assistant for SMEs in Australia. All-in-one AI virtual assistant for entrepreneurs Sydney. AI assistant for business automation Brisbane.", category: "Virtual Assistant" }
-      ].map(p => ({
-        ...p,
-        url: SITE.url + "#features",
-        availability: "https://schema.org/InStock",
-        price: 199, // fallback price to avoid missing field error
-        priceText: "Contact us for tailored pricing",
-        image: SITE.logo
-      }));
-    
-      // ---- FAQ items ----
-      var FAQ_ITEMS = [
-        { q: "What is Key AI Solution?", a: SITE.name + " provides AI automation products for businesses — " + LONG_TAIL_KEYWORD + "." },
-        { q: "How can I get a demo?", a: "Use the contact form on our site or email " + SITE.email + " to request a demo." },
-        { q: "Are integrations available with CRM/accounting systems?", a: "Yes, we integrate with CRMs and accounting tools via secure APIs. Custom integrations are also available." },
-        { q: "Is my data secure?", a: "We follow industry-standard security practices and align with SOC-2/ISO requirements." }
-      ];
-    
-      // ---- JSON-LD Builder ----
-      function buildJsonLd() {
-        return {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "LocalBusiness",
-              name: SITE.name,
-              url: SITE.url,
-              logo: SITE.logo,
-              email: SITE.email,
-              telephone: SITE.phone || undefined,
-              description: SITE.name + " provides AI solutions for business growth, including " + PRODUCTS[0].name + ". " + LONG_TAIL_KEYWORD + ".",
-              address: { "@type": "PostalAddress", addressCountry: "AU" },
-              sameAs: SITE.sameAs,
-              potentialAction: { "@type": "ContactAction", target: SITE.url + "#contact-form", name: "Request demo or contact" }
-            },
-            ...PRODUCTS.map(p => ({
-              "@type": "Product",
-              name: p.name,
-              image: [p.image],
-              description: p.description,
-              sku: p.id,
-              category: p.category,
-              url: p.url,
-              offers: {
-                "@type": "Offer",
-                url: p.url + "#contact-form",
-                availability: p.availability,
-                priceCurrency: SITE.priceCurrency,
-                price: p.price, // ensure price always exists
-                hasMerchantReturnPolicy: {
-                  "@type": "MerchantReturnPolicy",
-                  "applicableCountry": "AU",
-                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
-                },
-                shippingDetails: {
-                  "@type": "OfferShippingDetails",
-                  "shippingRate": {
-                    "@type": "MonetaryAmount",
-                    "value": "0",
-                    "currency": SITE.priceCurrency
-                  },
-                  "deliveryTime": {
-                    "@type": "ShippingDeliveryTime",
-                    "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
-                    "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
-                  },
-                  "shippingDestination": {
-                    "@type": "DefinedRegion",
-                    "addressCountry": "AU"
-                  }
-                },
-                seller: { "@type": "Organization", name: SITE.name }
-              }
-            })),
-            {
-              "@type": "FAQPage",
-              mainEntity: FAQ_ITEMS.map(item => ({
-                "@type": "Question",
-                name: item.q,
-                acceptedAnswer: { "@type": "Answer", text: item.a }
-              }))
-            },
-            {
-              "@type": "WebSite",
-              url: SITE.url,
-              potentialAction: {
-                "@type": "SearchAction",
-                target: SITE.url + "?s={search_term_string}",
-                "query-input": "required name=search_term_string"
-              }
-            }
-          ]
-        };
-      }
-    
-      function insertOrReplaceLD(jsonString) {
-        var id = "dynamic-seo-jsonld";
-        var existing = document.head.querySelector("#" + id);
-        if (existing) existing.parentNode.removeChild(existing);
-        var s = document.createElement("script");
-        s.type = "application/ld+json";
-        s.id = id;
-        s.text = jsonString;
-        document.head.appendChild(s);
-      }
-    
-      // Init
-      function init() {
-        var jsonLd = JSON.stringify(buildJsonLd(), (k, v) => (v === undefined ? undefined : v));
-        insertOrReplaceLD(jsonLd);
-      }
-    
-      if (document.readyState === "complete" || document.readyState === "interactive") {
-        setTimeout(init, 50);
-      } else {
-        document.addEventListener("DOMContentLoaded", init);
-      }
-    })();
-    </script>
-    
-            
+      
     
     <title>Key AI Solution - AI Solutions for Business Growth</title>
     <link rel="stylesheet" href="css/styles.css">
@@ -285,8 +134,7 @@
         <div class="container">
             <h2 class="section-title">Comprehensive AI Solutions for Business Growth</h2>
             
-            <div class="features-grid">
-                <!-- Feature 0 -->           
+            <div class="features-grid">      
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-chart-line"></i>
@@ -294,8 +142,16 @@
                     <h3 class="feature-title">AI Strategy Consulting & Implementation</h3>
                     <p class="feature-description">Expert guidance in developing and implementing AI strategies that align with your business objectives and drive measurable results.</p>
                 </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">AI Growth Engine for Auto & Moto Workshops</h3>
+                    <p class="feature-description">Turn missed calls, slow follow‑ups, and manual admin into booked jobs and repeat customers with an AI‑driven growth layer that sits on top of your existing workshop software.</p>
+                    <a href="https://automotogrow.keyaisolution.com/" class="feature-button">Get My AI Growth Plan</a>
+                </div>
 
-                <!-- Feature 1 -->
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-robot"></i>
@@ -304,7 +160,6 @@
                     <p class="feature-description">Tailored AI solutions that integrate seamlessly into your existing workflows, optimizing processes and driving efficiency.</p>
                 </div>
                 
-                <!-- Feature 2 -->
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-cogs"></i>
@@ -313,7 +168,6 @@
                     <p class="feature-description">End-to-end automation solutions that streamline your operations, reduce manual work, and enhance decision-making capabilities.</p>
                 </div>
                 
-                <!-- Feature 3 -->
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-chart-line"></i>
@@ -321,8 +175,7 @@
                     <h3 class="feature-title">Advanced AI Performance Analytics</h3>
                     <p class="feature-description">Real-time insights and customizable dashboards that help you measure and optimize the impact of AI on your business.</p>
                 </div>
-
-                <!-- Feature 4 -->           
+         
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-lock"></i>
@@ -331,7 +184,6 @@
                     <p class="feature-description">Technology architecture that is fully hosted in the cloud, ensuring compliance with SOC-2, ISO, and other industry standards.</p>
                 </div>
                 
-                <!-- Feature 6 -->
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-plug"></i>
@@ -354,7 +206,23 @@
                 <div class="calculator-container">
                     <div class="calculator-inputs">
                         <h3 class="calculator-title">Monthly Hours Spent</h3>
-                        
+                        <!-- AI-driven AutoMotoGrow for Workshops-->
+                        <div class="calculator-item">
+                            <div class="calculator-item-header">
+                                <div class="calculator-item-title">AI-driven AutoMotoGrow for Workshops</div>
+                                <div class="calculator-item-value">60 hours</div>
+                            </div>
+                            <div class="calculator-item-description">Capture every lead 24/7 with AI voice and chat, automate quotes, reminders, review requests, follow‑ups, campaigns</div>
+                            <div class="slider-container calculator-slider" id="automotogrow-automation">
+                                <div class="slider-track"></div>
+                                <div class="slider-thumb"></div>
+                            </div>
+                            <div class="slider-labels">
+                                <div>0 hours</div>
+                                <div>160 hours</div>
+                            </div>
+                        </div>
+
                         <!-- AI-driven Inbox Management -->
                         <div class="calculator-item">
                             <div class="calculator-item-header">
@@ -742,6 +610,11 @@
                         <h3 class="step-title">What would you like to accomplish with AI help?</h3>
                         <div class="checkbox-group">
                             <label class="checkbox-item">
+                                AI-Driven AutoMotoGrow for Workshops
+                                <input type="checkbox" name="ai_goal0" value="AI-Driven AutoMotoGrow for Workshops">
+                                <span class="checkmark"></span>
+                            </label>                            
+                            <label class="checkbox-item">
                                 AI-Driven Inbox Management
                                 <input type="checkbox" name="ai_goal1" value="AI-Driven Inbox Management">
                                 <span class="checkmark"></span>
@@ -1046,6 +919,7 @@
     </footer>
 
     <!-- JavaScript -->
+    <script src="js/seo_tuning.js"></script>
     <script src="js/main.js"></script>
     <script src="js/contact-form.js"></script>
     <script src="js/calculator.js"></script>

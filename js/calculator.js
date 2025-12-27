@@ -2,6 +2,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     // Default values for each automation
     const defaultValues = {
+        'automotogrow-automation': 60,
         'inbox-classification': 5,
         'email-followups': 5,
         'lead-qualification': 5,
@@ -17,6 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Maximum values for each automation (hours)
     const maxValues = {
+        'automotogrow-automation': 160,
         'inbox-classification': 40,
         'email-followups': 40,
         'lead-qualification': 40,
@@ -32,6 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Efficiency factors (percentage of time saved)
     const efficiencyFactors = {
+        'automotogrow-automation': 0.9,
         'inbox-classification': 0.8,
         'email-followups': 0.85,
         'lead-qualification': 0.75,

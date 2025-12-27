@@ -25,6 +25,7 @@ interface FormData {
     phone?: string;
     
     // AI goal fields
+    ai_goal0?: string;
     ai_goal1?: string;
     ai_goal2?: string;
     ai_goal3?: string;
@@ -173,19 +174,20 @@ export default {
     
     <div class="section">
       <h4>Selected AI Goals</h4>
-      <ul>
-        ${formData.ai_goal1 ? `<li>${formData.ai_goal1}</li>` : ''}
-        ${formData.ai_goal2 ? `<li>${formData.ai_goal2}</li>` : ''}
-        ${formData.ai_goal3 ? `<li>${formData.ai_goal3}</li>` : ''}
-        ${formData.ai_goal4 ? `<li>${formData.ai_goal4}</li>` : ''}
-        ${formData.ai_goal5 ? `<li>${formData.ai_goal5}</li>` : ''}
-        ${formData.ai_goal6 ? `<li>${formData.ai_goal6}</li>` : ''}
-        ${formData.ai_goal7 ? `<li>${formData.ai_goal7}</li>` : ''}
-        ${formData.ai_goal8 ? `<li>${formData.ai_goal8}</li>` : ''}
-        ${formData.ai_goal9 ? `<li>${formData.ai_goal9}</li>` : ''}
-        ${formData.ai_goal10 ? `<li>${formData.ai_goal10}</li>` : ''}
-        ${formData.ai_goal_other ? `<li>Other: ${formData.ai_goal_other}</li>` : ''}
-      </ul>
+            <ul>
+                ${formData.ai_goal0 ? `<li>${formData.ai_goal0}</li>` : ''}
+                ${formData.ai_goal1 ? `<li>${formData.ai_goal1}</li>` : ''}
+                ${formData.ai_goal2 ? `<li>${formData.ai_goal2}</li>` : ''}
+                ${formData.ai_goal3 ? `<li>${formData.ai_goal3}</li>` : ''}
+                ${formData.ai_goal4 ? `<li>${formData.ai_goal4}</li>` : ''}
+                ${formData.ai_goal5 ? `<li>${formData.ai_goal5}</li>` : ''}
+                ${formData.ai_goal6 ? `<li>${formData.ai_goal6}</li>` : ''}
+                ${formData.ai_goal7 ? `<li>${formData.ai_goal7}</li>` : ''}
+                ${formData.ai_goal8 ? `<li>${formData.ai_goal8}</li>` : ''}
+                ${formData.ai_goal9 ? `<li>${formData.ai_goal9}</li>` : ''}
+                ${formData.ai_goal10 ? `<li>${formData.ai_goal10}</li>` : ''}
+                ${formData.ai_goal_other ? `<li>Other: ${formData.ai_goal_other}</li>` : ''}
+            </ul>
     </div>
     
     <p><span class="label">Pain Points:</span> ${formData.pain_points || 'Not specified'}</p>
@@ -202,10 +204,25 @@ export default {
                 const randomString = Math.random().toString(36).substring(2, 10);
                 const messageId = `<${timestamp}.${randomString}@keyaisolution.com>`;
 
-                // Build a simple multipart MIME message as a string
-                const boundary = "----EmailFormBoundary" + Math.random().toString(36).substring(2);
-                const emailContent = 
-`From: ${env.EMAIL_FROM}
+                                // Build a simple multipart MIME message as a string
+                                const boundary = "----EmailFormBoundary" + Math.random().toString(36).substring(2);
+
+                                // Build dynamic selected goals for plain-text and HTML parts
+                                const selectedAiGoalsPlain = Object.keys(formData)
+                                    .filter(function (k) { return k.startsWith('ai_goal') && k !== 'ai_goal_other'; })
+                                    .map(function (k) { return formData[k]; })
+                                    .filter(Boolean)
+                                    .map(function (v) { return `- ${v}\n`; })
+                                    .join('') + (formData.ai_goal_other ? `- Other: ${formData.ai_goal_other}\n` : '');
+
+                                const selectedAiGoalsHtml = Object.keys(formData)
+                                    .filter(function (k) { return k.startsWith('ai_goal') && k !== 'ai_goal_other'; })
+                                    .map(function (k) { return formData[k]; })
+                                    .filter(Boolean)
+                                    .map(function (v) { return `<li>${v}</li>`; })
+                                    .join('') + (formData.ai_goal_other ? `<li>Other: ${formData.ai_goal_other}</li>` : '');
+
+                                const emailContent = `From: ${env.EMAIL_FROM}
 To: ${env.EMAIL_TO}
 Subject: ${env.EMAIL_SUBJECT}
 Message-ID: ${messageId}
@@ -232,18 +249,7 @@ PROJECT DETAILS:
 Goals: ${Array.isArray(formData.goals) ? formData.goals.join(', ') : formData.goals || 'Not specified'}
 
 Selected AI Goals:
-${formData.ai_goal1 ? `- ${formData.ai_goal1}
-` : ''}${formData.ai_goal2 ? `- ${formData.ai_goal2}
-` : ''}${formData.ai_goal3 ? `- ${formData.ai_goal3}
-` : ''}${formData.ai_goal4 ? `- ${formData.ai_goal4}
-` : ''}${formData.ai_goal5 ? `- ${formData.ai_goal5}
-` : ''}${formData.ai_goal6 ? `- ${formData.ai_goal6}
-` : ''}${formData.ai_goal7 ? `- ${formData.ai_goal7}
-` : ''}${formData.ai_goal8 ? `- ${formData.ai_goal8}
-` : ''}${formData.ai_goal9 ? `- ${formData.ai_goal9}
-` : ''}${formData.ai_goal10 ? `- ${formData.ai_goal10}
-` : ''}${formData.ai_goal_other ? `- Other: ${formData.ai_goal_other}
-` : ''}
+${selectedAiGoalsPlain}
 Pain Points: ${formData.pain_points}
 Timeline: ${formData.timeline}
 Budget: ${formData.budget}
@@ -252,7 +258,9 @@ Annual Revenue: ${formData.annual_revenue}
 --${boundary}
 Content-Type: text/html; charset=utf-8
 
-${htmlContent}
+<html><body>
+${htmlContent.replace('<ul>', '<ul>' ).replace('</ul>', selectedAiGoalsHtml ? selectedAiGoalsHtml + '</ul>' : '</ul>')}
+</body></html>
 
 --${boundary}--
 `;

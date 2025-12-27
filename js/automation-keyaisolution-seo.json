@@ -1,0 +1,91 @@
+<!-- Meta Description for Search Engines -->
+<meta name="description" content="KeyAI Solution delivers advanced AI automation — from AutoMotoGrow for auto & moto shops to business process automation, bespoke AI software, RAG-powered data agents, AI content generation, seamless system integration, and expert AI strategy consulting. Boost efficiency, accuracy, and growth with intelligent automation.">
+
+<!-- Open Graph Tags for Social Media -->
+<meta property="og:title" content="KeyAI Solution | AI Automation & Intelligent Business Solutions">
+<meta property="og:description" content="Transform your business with AI automation — AutoMotoGrow, AI chat & voice support, process automation, content generation, RAG data agents, seamless system integration, and AI strategy consulting.">
+<meta property="og:image" content="https://storage.googleapis.com/msgsndr/ONuryn6uDVUqW92G1CgB/media/68e500b01c4c00ea9c86dc9e.jpeg">
+<meta property="og:url" content="https://automation.keyaisolution.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KeyAI Solution">
+
+<!-- Twitter Card for Enhanced Social Preview -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KeyAI Solution | AI Automation & Intelligent Business Solutions">
+<meta name="twitter:description" content="Comprehensive AI automation — AutoMotoGrow, process automation, bespoke AI software, RAG assistants, content generation, system integration, and strategy consulting.">
+<meta name="twitter:image" content="https://storage.googleapis.com/msgsndr/ONuryn6uDVUqW92G1CgB/media/68e500b01c4c00ea9c86dc9e.jpeg">
+
+<!-- Structured Data for AI Search & Rich Results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "KeyAI Solution",
+  "url": "https://automation.keyaisolution.com",
+  "logo": "https://storage.googleapis.com/msgsndr/ONuryn6uDVUqW92G1CgB/media/689a63e4924ed907591d5c84.png",
+  "description": "KeyAI Solution provides complete AI automation and consulting services — helping businesses streamline operations, automate workflows, and boost growth using intelligent AI technologies.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "AI Automation Solutions",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI-Driven AutoMotoGrow Solutions",
+          "description": "AI automation for auto and moto shops — capture every lead 24/7 with AI voice, chat and missed‑call text‑back, and automate estimates, reminders, review requests, follow‑ups, and campaigns"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI-Driven Business Process Automation",
+          "description": "Automates repetitive business tasks, improves accuracy, and reduces costs using cutting-edge AI technology."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bespoke AI Software Solutions",
+          "description": "Custom AI software designed to solve unique business challenges, enhance productivity, and drive innovation."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Talk to Company’s DB with Agentic RAG",
+          "description": "AI-powered Agentic RAG for instant company data access — query databases via Telegram or web, organize documents, and get fast, accurate insights."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI Content Generation",
+          "description": "Automates property listings, lead generation, and AI-based content creation across blogs, videos, and social media."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Seamless AI System Integration",
+          "description": "AI-driven billing and invoice processing — detects, scans, extracts, and integrates data securely with accounting systems."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI Strategy Consulting",
+          "description": "Professional AI consulting for strategy development, deployment, and post-implementation optimization."
+        }
+      }
+    ]
+  },
+  "keywords": "AI automation, AutoMotoGrow, AI chatbot, voice AI, RAG agent, business automation, bespoke AI software, AI system integration, AI content generation, AI consulting, KeyAI Solution"
+}
+</script>

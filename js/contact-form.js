@@ -197,10 +197,12 @@ document.addEventListener('DOMContentLoaded', function() {
             
             for (const [key, value] of formData.entries()) {
                 if (key.startsWith('ai_goal') && key !== 'ai_goal_other') {
-                    // This captures ai_goal1 through ai_goal10
+                    // Capture any ai_goal* checkbox (including ai_goal0) and keep original key
                     aiGoals.push(value);
+                    formJson[key] = value;
                 } else if (key === 'ai_goal_other') {
                     aiGoalOther = value;
+                    formJson.ai_goal_other = value;
                 } else {
                     formJson[key] = value;
                 }
