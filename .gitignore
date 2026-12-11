@@ -12,5 +12,9 @@
 .windsurf
 .examples
 
+# Local-only work folders
+/scrollcraft/
+/docs/superpowers/
+
 venv
 .dev.vars

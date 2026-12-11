@@ -260,3 +260,8 @@ textarea.form-control {
     text-align: center;
   }
 }
+
+.checkbox-item:focus-within .checkmark,.radio-item:focus-within .radio-mark { outline: 3px solid #f0c22e; outline-offset: 3px; }
+.noscript-form-note { padding: 16px; margin: 0 0 20px; border-left: 3px solid #f0c22e; background: rgba(255,255,255,.06); }
+.btn-submit:disabled { opacity: .55; cursor: not-allowed; }
+.step-title:focus { outline: 3px solid #f0c22e; outline-offset: 4px; }
