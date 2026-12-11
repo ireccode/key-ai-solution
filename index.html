@@ -38,6 +38,7 @@
       
     
     <title>Key AI Solution - AI Solutions for Business Growth</title>
+    <link rel="stylesheet" href="css/scrollcraft.css">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/contact-form.css">
     <link rel="stylesheet" href="css/calculator.css">
@@ -89,7 +90,7 @@
                 <div class="logo-text"><span class="logo-key">KEY</span> <span class="logo-ai">AI</span> <span class="logo-solution">SOLUTION</span></div>
             </div>
             
-            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open section navigation" aria-expanded="false" aria-controls="dividerNav">
                 <i class="fas fa-bars"></i>
             </button>
             
@@ -113,19 +114,70 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container hero-content">
-            <div class="hero-text fade-in">
-                <h1 class="hero-title">Key <span>AI Solutions</span> for Business Growth</h1>
-                <p class="hero-subtitle">Unlock  potential with safe, responsible, and powerful AI solutions tailored to your business needs.</p>
+    <main data-industry-root data-industry-state="neutral" data-industry-background="" data-industry-mobile="images/logo.webp">
+    <nav class="divider-nav" id="dividerNav" data-divider-nav aria-label="Page sections">
+        <ul>
+            <li><a href="#home">Home</a></li><li><a href="#features">Features</a></li><li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li><li><a href="#contact-form">Contact</a></li>
+            <li><a href="https://automation.keyaisolution.com/" target="_blank" rel="noopener noreferrer">Automations</a></li>
+            <li><a href="#" data-cal-link="irek-keyaisolution/free-demo">Book Free Demo</a></li>
+            <li><a href="#" data-cal-link="irek-keyaisolution/ai-strategy-consultation">Book Consultation</a></li>
+        </ul>
+    </nav>
+    <!-- Act 1: scene and offer -->
+    <section class="hero" id="home" data-sc-act="flow">
+        <div class="split-stage hero-stage">
+            <div class="hero-copy">
+                <a class="hero-brand" href="#home" aria-label="Key AI Solution home"><img src="images/logo.webp" alt="Key AI Solution"></a>
+                <p class="eyebrow">Practical AI for real business workflows</p>
+                <h1 class="hero-title" data-industry-headline data-sc-cue="0">Key AI Solutions for Business Growth</h1>
+                <p class="hero-subtitle" data-industry-supporting-copy data-sc-cue="0">Unlock potential with safe, responsible, and powerful AI solutions tailored to your business needs.</p>
                 <div class="hero-buttons">
-                    <a href="#contact-form" class="primary-button">Get Started</a>
+                    <a href="https://orchestrator.keyaisolution.com/l/a9VofTRT1yQhQyBqSAJo/home" class="primary-button" data-industry-cta>Key AI Orchestrator</a>
                     <a href="#savings" class="secondary-button">Learn More</a>
                 </div>
             </div>
-            <div class="hero-image slide-up">
-                <img src="images/logo.webp" alt="Key AI Solution">
+            <div class="hero-visual" aria-label="Key AI industry scene">
+                <div class="hero-plane hero-plane--background" data-hero-layer="background" data-sc-parallax="-0.22" aria-hidden="true"></div>
+                <picture class="hero-plane hero-plane--subject">
+                    <source data-industry-mobile-source media="(max-width: 760px)" srcset="images/logo.webp">
+                    <img src="images/logo.webp" alt="Key AI Solution scene" data-industry-image data-hero-layer="subject" data-sc-parallax="0.19" fetchpriority="high" decoding="async">
+                </picture>
+                <div class="hero-plane hero-plane--foreground" data-hero-layer="foreground" aria-hidden="true">
+                    <svg viewBox="0 0 1344 756" preserveAspectRatio="none" role="presentation" focusable="false">
+                        <g data-line-scene="neutral"><path data-orchestrator-path d="M420 380 C540 380 610 310 700 310 S870 430 970 430"/><circle cx="420" cy="380" r="8"/><circle cx="700" cy="310" r="8"/><circle cx="970" cy="430" r="8"/></g>
+                        <g data-line-scene="property"><path data-orchestrator-path d="M820 496 L934 436 L1010 360 L1122 120 L1170 315 L1018 411 L1174 452"/><circle cx="820" cy="496" r="8"/><circle cx="934" cy="436" r="8"/><circle cx="1010" cy="360" r="8"/><circle cx="1122" cy="120" r="8"/><circle cx="1170" cy="315" r="8"/><circle cx="1018" cy="411" r="8"/><circle cx="1174" cy="452" r="8"/></g>
+                        <g data-line-scene="automotive"><path data-orchestrator-path d="M155 380 L324 459 L850 375 L919 198 L996 240 L1111 266 L1210 319 L1073 407"/><circle cx="155" cy="380" r="8"/><circle cx="324" cy="459" r="8"/><circle cx="850" cy="375" r="8"/><circle cx="919" cy="198" r="8"/><circle cx="996" cy="240" r="8"/><circle cx="1111" cy="266" r="8"/><circle cx="1210" cy="319" r="8"/><circle cx="1073" cy="407" r="8"/></g>
+                        <g data-line-scene="construction"><path data-orchestrator-path d="M539 320 L682 446 L773 593 M682 446 L762 254 L848 352 L1013 192 L1064 428"/><circle cx="539" cy="320" r="8"/><circle cx="682" cy="446" r="8"/><circle cx="773" cy="593" r="8"/><circle cx="762" cy="254" r="8"/><circle cx="848" cy="352" r="8"/><circle cx="1013" cy="192" r="8"/><circle cx="1064" cy="428" r="8"/></g>
+                    </svg>
+                </div>
+                <img class="hero-auto-layer hero-auto-layer--lines" data-automotive-scroll-layer="lines" data-sc-parallax="-0.3" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-auto-layer hero-auto-layer--composite" data-automotive-scroll-layer="composite" data-sc-parallax="0.08" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--all" data-industry-sequence-layer="property:all" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--background" data-industry-sequence-layer="property:background" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--lines" data-industry-sequence-layer="property:lines" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--all" data-industry-sequence-layer="construction:all" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--background" data-industry-sequence-layer="construction:background" alt="" aria-hidden="true" decoding="async">
+                <img class="hero-industry-sequence hero-industry-sequence--lines" data-industry-sequence-layer="construction:lines" alt="" aria-hidden="true" decoding="async">
+            </div>
+        </div>
+    </section>
+
+    <!-- Act 2: industry selection and sourced benefits -->
+    <section class="industry-act" data-sc-act="reveal" aria-labelledby="industry-title">
+        <div class="split-stage industry-stage">
+            <div class="industry-intro"><p class="eyebrow">Choose the work you do</p><h2 id="industry-title">A matching offer for your industry</h2></div>
+            <div class="industry-details">
+                <div class="industry-switcher" data-industry-switcher role="group" aria-label="Choose an industry">
+                    <button type="button" data-industry="property" aria-pressed="false">Property Management</button>
+                    <button type="button" data-industry="automotive" aria-pressed="false">Automotive</button>
+                    <button type="button" data-industry="construction" aria-pressed="false">Construction</button>
+                </div>
+                <ul class="industry-benefits" aria-label="Industry benefits">
+                    <li data-industry-benefit>AI strategy aligned to business goals</li>
+                    <li data-industry-benefit>Custom agents and automation pipelines</li>
+                    <li data-industry-benefit>Analytics, security and 850+ integrations</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -196,8 +248,18 @@
     </section>
 
     <div style="position: relative; width: 100%; display: block; clear: both;" id="savings">
-        <!-- Calculator Section -->
-        <section class="calculator-section" id="calculator">
+        <!-- Act 4: the Orchestrator resolution -->
+    <section class="orchestrator-quiet" data-sc-act="flow" data-orchestrator-quiet aria-label="A quiet pause before the workflow connects"><div class="split-stage"><p>One connected workflow, built around the tools you already use.</p></div></section>
+    <section class="orchestrator-act" data-sc-act="pin" data-sc-span="3.2" data-orchestrator-root aria-labelledby="orchestrator-title">
+        <div class="split-stage orchestrator-stage" data-sc-stage>
+            <div class="orchestrator-scene" aria-hidden="true"><span class="orchestrator-node"></span><span class="orchestrator-node"></span><span class="orchestrator-node"></span></div>
+            <div class="orchestrator-card-wrap"><article class="orchestrator-card" data-orchestrator-card><p class="eyebrow">Key AI Solution</p><h2 id="orchestrator-title">Key AI Orchestrator (KAO)</h2><p>AI agents and automations connected to your business workflows.</p><ul><li>Custom agents and automation pipelines</li><li>Analytics, security and integrations</li><li>Work alongside existing systems</li></ul><a class="primary-button" href="https://orchestrator.keyaisolution.com/l/a9VofTRT1yQhQyBqSAJo/home">Explore the Orchestrator</a></article></div>
+            <svg class="orchestrator-line" data-orchestrator-line viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path data-orchestrator-path d="M8 70 C25 28 44 83 60 48 S82 48 94 30"/></svg>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+        <section class="calculator-section" id="calculator" data-sc-act="flow">
             <div class="container">
                 <h2 class="section-title">Calculate <span>Your</span> Potential AI-Driven Efficiency <span>Gains</span></h2>
             <p class="section-subtitle">Discover how our AI automation solutions can transform your business operations</p>
@@ -206,17 +268,14 @@
                 <div class="calculator-container">
                     <div class="calculator-inputs">
                         <h3 class="calculator-title">Monthly Hours Spent</h3>
-                        <!-- AI-driven AutoMotoGrow for Workshops-->
+                        <!-- KAO for your industry -->
                         <div class="calculator-item">
                             <div class="calculator-item-header">
-                                <div class="calculator-item-title">AI-driven AutoMotoGrow for Workshops</div>
+                                <div class="calculator-item-title">KAO for your industry</div>
                                 <div class="calculator-item-value">60 hours</div>
                             </div>
                             <div class="calculator-item-description">Capture every lead 24/7 with AI voice and chat, automate quotes, reminders, review requests, follow‑ups, campaigns</div>
-                            <div class="slider-container calculator-slider" id="automotogrow-automation">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="automotogrow-automation" type="range" min="0" max="160" step="1" value="60" aria-label="KAO for your industry">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>160 hours</div>
@@ -230,10 +289,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Automatically categorizes and prioritizes incoming leads and billing emails</div>
-                            <div class="slider-container calculator-slider" id="inbox-classification">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="inbox-classification" type="range" min="0" max="40" step="1" value="5" aria-label="AI-Driven Inbox Management">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -247,10 +303,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Automatically trigger personalized email sequences for leads and invoices</div>
-                            <div class="slider-container calculator-slider" id="email-followups">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="email-followups" type="range" min="0" max="40" step="1" value="5" aria-label="Personalized Email Follow-Ups">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -264,10 +317,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Captures from email key lead information and contact verification</div>
-                            <div class="slider-container calculator-slider" id="lead-qualification">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="lead-qualification" type="range" min="0" max="40" step="1" value="5" aria-label="AI-Driven Lead Qualification">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -281,10 +331,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Detects invoices, extracts data, centralizes storage for approval, and sends to accounting system</div>
-                            <div class="slider-container calculator-slider" id="invoice-processing">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="invoice-processing" type="range" min="0" max="40" step="1" value="5" aria-label="Automated Invoice Processing">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -298,10 +345,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Automate the process of onboarding client documents and emails</div>
-                            <div class="slider-container calculator-slider" id="document-onboarding">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="document-onboarding" type="range" min="0" max="40" step="1" value="5" aria-label="Client Documents Onboarding">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -315,10 +359,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Vectorized document storage and updates for AI-powered search</div>
-                            <div class="slider-container calculator-slider" id="document-management">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="document-management" type="range" min="0" max="40" step="1" value="5" aria-label="AI-Driven Document Management">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -332,10 +373,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Talk to your company's Knowledge Base with context-aware responses with RAG</div>
-                            <div class="slider-container calculator-slider" id="knowledge-base">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="knowledge-base" type="range" min="0" max="40" step="1" value="5" aria-label="Conversational Knowledge Base Access">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -349,10 +387,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Automate the process of generating new leads</div>
-                            <div class="slider-container calculator-slider" id="lead-generation">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="lead-generation" type="range" min="0" max="40" step="1" value="5" aria-label="Automated Lead Generation">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -366,10 +401,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Automate the process of generating high-quality content</div>
-                            <div class="slider-container calculator-slider" id="content-generation">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="content-generation" type="range" min="0" max="40" step="1" value="5" aria-label="Automated Content Generation">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -383,10 +415,7 @@
                                 <div class="calculator-item-value">5 hours</div>
                             </div>
                             <div class="calculator-item-description">Your comprehensive AI assistant for all tasks</div>
-                            <div class="slider-container calculator-slider" id="ultimate-assistant">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="ultimate-assistant" type="range" min="0" max="40" step="1" value="5" aria-label="Ultimate Assistant">
                             <div class="slider-labels">
                                 <div>0 hours</div>
                                 <div>40 hours</div>
@@ -402,10 +431,7 @@
                                 <div class="calculator-item-value">$50</div>
                             </div>
                             <div class="calculator-item-description">How much is an hour worth to you?</div>
-                            <div class="slider-container calculator-slider" id="hourly-value">
-                                <div class="slider-track"></div>
-                                <div class="slider-thumb"></div>
-                            </div>
+                            <input class="calculator-slider" id="hourly-value" type="range" min="0" max="500" step="1" value="50" aria-label="Value of Your Time">
                             <div class="slider-labels">
                                 <div>$50/hour</div>
                                 <div>$500/hour</div>
@@ -446,6 +472,8 @@
     </div>
 
 
+    <!-- Act 6: trust -->
+    <section class="trust-act" data-sc-act="reveal" aria-label="About Key AI Solution, testimonials and frequently asked questions">
     <!-- About Section -->
     <section class="about" id="about">
         <div class="container">
@@ -583,6 +611,10 @@
     </section>
 
 
+    </section>
+
+    <!-- Act 7: resolve -->
+    <section class="close-act" data-sc-act="flow">
     <!-- Contact Form Section -->
     <section class="contact-form-section" id="contact-form">
         <div class="container">
@@ -601,17 +633,18 @@
                         <div class="step-dot"></div>
                         <div class="step-dot"></div>
                     </div>
-                    <div class="progress-text">Step 1 of 6</div>
+                    <div class="progress-text" aria-live="polite" aria-atomic="true">Step 1 of 6</div>
                 </div>
                 
+                <noscript><p class="noscript-form-note">The interactive enquiry form needs JavaScript. Email <a href="mailto:info@keyaisolution.com">info@keyaisolution.com</a> instead.</p></noscript>
                 <form id="multi-step-form">
                     <!-- Step 1 -->
                     <div class="form-step active">
                         <h3 class="step-title">What would you like to accomplish with AI help?</h3>
                         <div class="checkbox-group">
                             <label class="checkbox-item">
-                                AI-Driven AutoMotoGrow for Workshops
-                                <input type="checkbox" name="ai_goal0" value="AI-Driven AutoMotoGrow for Workshops">
+                                Key AI Orchestrator (KAO) for your industry
+                                <input type="checkbox" name="ai_goal0" value="Key AI Orchestrator (KAO) for your industry">
                                 <span class="checkmark"></span>
                             </label>                            
                             <label class="checkbox-item">
@@ -840,7 +873,7 @@
                         
                         <div class="form-buttons">
                             <button type="button" class="form-button btn-back">Back</button>
-                            <button type="submit" class="form-button btn-submit">Submit</button>
+                            <button type="submit" class="form-button btn-submit" disabled>Submit</button>
                         </div>
                     </div>
                 </form>
@@ -911,16 +944,28 @@
                 </div>
             </div>
         </div>
-        <script 
-          src="https://beta.leadconnectorhq.com/loader.js"  
-          data-resources-url="https://beta.leadconnectorhq.com/chat-widget/loader.js" 
-          data-widget-id="68aedc6ccae79652371304ad"   > 
-        </script>
+        <script src="https://app.keyaisolution.com/widget.js" data-sa="a9VofTRT1yQhQyBqSAJo" async></script>
     </footer>
+    </section>
+    </main>
 
     <!-- JavaScript -->
+    <script src="js/scrollcraft.js"></script>
     <script src="js/seo_tuning.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/industry-content.js"></script>
+    <script src="js/industry-switcher.js"></script>
+    <script src="js/orchestrator-line.js"></script>
+    <script src="js/automotive-hero.js"></script>
+    <script src="js/industry-hero-scroll.js"></script>
+    <script>
+        ScrollCraft.mount(document);
+        initIndustrySwitcher({ root: document.querySelector('[data-industry-root]'), windowRef: window });
+        initOrchestratorLine({ root: document.querySelector('[data-orchestrator-root]'), windowRef: window });
+        initAutomotiveHero({ root: document.querySelector('[data-industry-root]'), windowRef: window });
+        initIndustryHeroScroll({ root: document.querySelector('[data-industry-root]'), windowRef: window });
+    </script>
+    <script src="js/calculator-math.js"></script>
     <script src="js/contact-form.js"></script>
     <script src="js/calculator.js"></script>
 </body>

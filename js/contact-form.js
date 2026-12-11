@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
             button.addEventListener('click', function() {
                 if (validateStep(currentStep)) {
                     currentStep++;
-                    showStep(currentStep);
+                    showStep(currentStep, true);
                     updateProgress();
                 }
             });
@@ -29,24 +29,23 @@ document.addEventListener('DOMContentLoaded', function() {
         backButtons.forEach(button => {
             button.addEventListener('click', function() {
                 currentStep--;
-                showStep(currentStep);
+                showStep(currentStep, true);
                 updateProgress();
             });
         });
         
-        // Add event listener to submit button
-        if (submitButton) {
-            submitButton.addEventListener('click', function(e) {
+        const form = document.getElementById('multi-step-form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
                 e.preventDefault();
-                if (validateStep(currentStep)) {
-                    submitForm();
-                }
+                if (currentStep === formSteps.length - 1 && validateStep(currentStep)) submitForm();
             });
         }
+        if (submitButton) submitButton.disabled = false;
     }
     
     // Show the specified step
-    function showStep(stepIndex) {
+    function showStep(stepIndex, moveFocus = false) {
         formSteps.forEach((step, index) => {
             step.classList.toggle('active', index === stepIndex);
         });
@@ -60,6 +59,10 @@ document.addEventListener('DOMContentLoaded', function() {
             document.querySelector('.form-step.active .btn-back').style.visibility = 'hidden';
         } else {
             document.querySelector('.form-step.active .btn-back').style.visibility = 'visible';
+        }
+        if (moveFocus) {
+            const heading = document.querySelector('.form-step.active .step-title');
+            if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
         }
     }
     
